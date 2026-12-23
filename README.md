@@ -2,6 +2,7 @@
 
 Live: https://algorconsulting.github.io/melt-shop-operations/
 Demo video: https://algorconsulting.github.io/melt-shop-operations/demo/
+Detailed multi-tab version: https://algorconsulting.github.io/melt-shop-operations/full/
 Book a call: https://calendar.app.google/xiyrXcRKc4dQfyF88
 
 A representational sample built by ALGOR Consulting Group (https://www.algor-consulting.com/). All figures are synthetic and illustrative; no client data is used.
